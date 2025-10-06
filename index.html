@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Infotech Wizard — Frontend assignment implementation (hero and features).">
+    <title>Infotech Wizard - Assignment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#hero" aria-label="Infotech Wizard Home">
+                <img class="logo-img" src="assets/logo.svg" alt="Infotech Wizard logo" width="32" height="32">
+                <span class="logo-text">Infotech Wizard</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact" class="button button--primary">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="hero">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <h1 class="hero-title">Build Smart. Ship Faster.</h1>
+                    <p class="hero-subtitle">High‑quality engineering, delivered with precision and speed.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="button button--primary">Get Started</a>
+                        <a href="#features" class="button button--ghost">Learn More</a>
+                    </div>
+                </div>
+                <figure class="hero-media">
+                    <img src="assets/hero-placeholder.svg" alt="Abstract product preview illustration" width="800" height="600">
+                </figure>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">Why Choose Us</h2>
+                    <p class="section-subtitle">Engineering excellence with a focus on outcomes.</p>
+                </header>
+                <div class="feature-grid">
+                    <article class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">⚡</div>
+                        <h3 class="feature-title">Performance</h3>
+                        <p class="feature-text">Optimized experiences with modern best practices.</p>
+                    </article>
+                    <article class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">🎯</div>
+                        <h3 class="feature-title">Precision</h3>
+                        <p class="feature-text">Pixel‑perfect implementation matching design specs.</p>
+                    </article>
+                    <article class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">🔒</div>
+                        <h3 class="feature-title">Quality</h3>
+                        <p class="feature-text">Maintainable, accessible, and thoroughly tested code.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Infotech Wizard. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Keep JS minimal; only essentials allowed
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
+
