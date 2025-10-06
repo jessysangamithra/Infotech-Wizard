@@ -38,6 +38,11 @@
                         <a href="#contact" class="button button--primary">Get Started</a>
                         <a href="#features" class="button button--ghost">Learn More</a>
                     </div>
+                    <ul class="trust-list" aria-hidden="true">
+                        <li>Used by design teams</li>
+                        <li>99.9% uptime</li>
+                        <li>Enterprise ready</li>
+                    </ul>
                 </div>
                 <figure class="hero-media">
                     <img src="assets/hero-placeholder.svg" alt="Abstract product preview illustration" width="800" height="600">
@@ -67,14 +72,110 @@
                         <h3 class="feature-title">Quality</h3>
                         <p class="feature-text">Maintainable, accessible, and thoroughly tested code.</p>
                     </article>
+                    <article class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">🔗</div>
+                        <h3 class="feature-title">Integrations</h3>
+                        <p class="feature-text">Connect with popular tools and APIs effortlessly.</p>
+                    </article>
+                    <article class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">📈</div>
+                        <h3 class="feature-title">Analytics</h3>
+                        <p class="feature-text">Actionable metrics to measure impact and iterate fast.</p>
+                    </article>
+                    <article class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">🤝</div>
+                        <h3 class="feature-title">Support</h3>
+                        <p class="feature-text">Responsive support and dedicated onboarding.</p>
+                    </article>
+                </div>
+
+                <div class="secondary-section">
+                    <div class="testimonials">
+                        <h3 class="subheading">What our clients say</h3>
+                        <blockquote class="testimonial">
+                            "Infotech Wizard took our concept to production in weeks. Incredible clarity and execution."
+                            <cite>— Priya K., Product Lead</cite>
+                        </blockquote>
+                    </div>
+
+                    <div class="pricing">
+                        <h3 class="subheading">Simple pricing</h3>
+                        <div class="pricing-grid">
+                            <div class="price-card">
+                                <h4>Starter</h4>
+                                <p class="price">Free</p>
+                                <p class="muted">For prototypes and experiments</p>
+                            </div>
+                            <div class="price-card price-card--popular">
+                                <h4>Professional</h4>
+                                <p class="price">$29/mo</p>
+                                <p class="muted">Collaboration-ready for small teams</p>
+                            </div>
+                            <div class="price-card">
+                                <h4>Enterprise</h4>
+                                <p class="price">Custom</p>
+                                <p class="muted">SLA, SSO and priority support</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
+        
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">Let's build something together</h2>
+                    <p class="section-subtitle">Tell us about your project — we’ll be in touch within one business day.</p>
+                </header>
+
+                <!-- Netlify-ready form -->
+                <form name="contact" method="POST" data-netlify="true" class="contact-form">
+                    <input type="hidden" name="form-name" value="contact">
+                    <div class="form-grid">
+                        <label class="form-field">
+                            <span class="label-text">Name</span>
+                            <input type="text" name="name" required>
+                        </label>
+                        <label class="form-field">
+                            <span class="label-text">Email</span>
+                            <input type="email" name="email" required>
+                        </label>
+                        <label class="form-field form-field--full">
+                            <span class="label-text">Message</span>
+                            <textarea name="message" rows="5" required></textarea>
+                        </label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="button button--primary">Send message</button>
+                        <span class="form-note">Or email us at <a href="mailto:hello@infotech-wizard.example">hello@infotech-wizard.example</a></span>
+                    </div>
+                </form>
+            </div>
+        </section>
+
     </main>
 
-    <footer class="site-footer" id="contact">
+    <footer class="site-footer">
         <div class="container footer-inner">
-            <p>© <span id="year"></span> Infotech Wizard. All rights reserved.</p>
+            <div class="footer-grid">
+                <div>
+                    <a class="logo" href="#hero" aria-label="Infotech Wizard Home">
+                        <img class="logo-img" src="assets/logo.svg" alt="Infotech Wizard logo" width="28" height="28">
+                        <span class="logo-text">Infotech Wizard</span>
+                    </a>
+                    <p class="muted">© <span id="year"></span> Infotech Wizard. All rights reserved.</p>
+                </div>
+                <nav aria-label="Footer" class="footer-nav">
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="socials">
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                </div>
+            </div>
         </div>
     </footer>
 
@@ -84,5 +185,3 @@
     </script>
 </body>
 </html>
-
-
